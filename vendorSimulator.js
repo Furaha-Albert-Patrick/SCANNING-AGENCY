@@ -46,3 +46,4 @@ export async function simulateVendorPrint(message) {
     console.error(`[vendorSimulator] webhook call failed with status ${res.status}`);
   }
 }
+
