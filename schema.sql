@@ -38,3 +38,6 @@ CREATE UNIQUE INDEX one_pending_job_per_attendee
   WHERE status = 'PENDING';
 
 CREATE INDEX idx_print_jobs_attendee ON print_jobs (attendee_id);
+
+
+
